@@ -6,3 +6,7 @@ app = Flask(__name__)
 def home():
     return render_template('index.html')
 
+@app.route('/problematic')
+def problematic():
+    return render_template('problematic.html')
+
